@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">LOAC</string>
+    <string name="app_tagline">دروس الثانية إعدادي التفاعلية</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_games">الألعاب</string>
+    <string name="nav_progress">الإنجازات</string>
+    <string name="semester_1">الدورة 1</string>
+    <string name="semester_2">الدورة 2</string>
+    <string name="tab_explain">الشرح</string>
+    <string name="tab_exercises">التمارين</string>
+    <string name="tab_games">الألعاب</string>
+    <string name="tab_tutor">المساعد</string>
+    <string name="search_lessons_hint">ابحث عن درس أو مفهوم...</string>
+    <string name="filter_all">الكل</string>
+    <string name="filter_new">جديد</string>
+    <string name="filter_learning">قيد الإتقان</string>
+    <string name="filter_mastered">متقن</string>
+    <string name="ai_firebase_notice">ملاحظة: المساعد الذكي المباشر يشتغل عبر خدمة Firebase AI Logic (لم يتم تفعيلها حالياً). الردود الظاهرة هي ردود نموذجية تجريبية مبنية على ملخص الدرس.</string>
+    <string name="tutor_input_hint">اكتب سؤالك حول هذا الدرس...</string>
+    <string name="cd_back">رجوع</string>
+    <string name="cd_hero_banner">لوحة ترحيب تطبيق LOAC</string>
+    <string name="cd_games_banner">لوحة مركز الألعاب التعليمية</string>
+    <string name="cd_trophy_banner">كأس الإنجازات والتفوق</string>
+    <string name="cd_toggle_theme">تبديل الوضع الليلي والنهاري</string>
+    <string name="cd_send_question">إرسال السؤال</string>
+</resources>

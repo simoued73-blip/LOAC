@@ -1,0 +1,6 @@
+{
+  "name": "LOAC",
+  "description": "تطبيق تفاعلي لدروس الثانية إعدادي بالمغرب مع الشرح المبسط والتمارين المصححة و4 ألعاب تعليمية لكل درس ومساعد ذكي",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
